@@ -170,4 +170,5 @@ A curated list of research in machine learning systems. Link to the code if avai
 - Colossal-AI: A Unified Deep Learning System for Big Model Era [[Blog]](https://medium.com/@hpcaitech/train-18-billion-parameter-gpt-models-with-a-single-gpu-on-your-personal-computer-8793d08332dc) [[GitHub]](https://github.com/hpcaitech/ColossalAI)
 - Data Engineer Roadmap [[Scaler Blogs]](https://www.scaler.com/blog/data-engineer-roadmap/)
 - Build an ML Framework from Scratch [[Blog]](https://haifengjin.com/build-an-ml-framework-from-scratch/) [[GitHub]](https://github.com/haifeng-jin/readable-ml-framework)
+- Grokking the AI System Design Interview: building blocks (model serving, continuous batching and the KV cache, GPU capacity planning, feature stores) and design questions for ML and LLM systems [[GitHub]](https://github.com/design-gurus/grokking-ai-system-design)
 
